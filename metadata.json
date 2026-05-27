@@ -1,0 +1,6 @@
+{
+  "name": "Cheongju University Campus Life",
+  "description": "An elegant, academic minimalist portal for Cheongju University student experience, activities, housing, and campus events calendar.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

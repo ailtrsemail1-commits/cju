@@ -1,0 +1,31 @@
+@import url('https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=Noto+Sans+KR:wght@300;400;500;700;900&family=JetBrains+Mono:wght@400;500;600&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", "Noto Sans KR", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom palette as per Academic Clarity spec */
+  --color-brand-primary: #003e6f;
+  --color-brand-primary-dark: #001c37;
+  --color-brand-primary-light: #a5cbff;
+  --color-brand-primary-container: #005696;
+  --color-brand-on-primary: #ffffff;
+  
+  --color-brand-secondary: #585e6e;
+  --color-brand-secondary-container: #dadff2;
+  --color-brand-surface: #f7fafd;
+  --color-brand-surface-card: #ffffff;
+  --color-brand-on-surface: #181c1e;
+  --color-brand-on-surface-variant: #414750;
+  --color-brand-outline: #727781;
+  --color-brand-outline-variant: #c1c7d2;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-brand-surface);
+  color: var(--color-brand-on-surface);
+  -webkit-font-smoothing: antialiased;
+}
+
